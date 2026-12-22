@@ -13,6 +13,9 @@ import org.lineageos.settings.R
 import org.lineageos.settings.pluskey.PlusKeySettingsActivity
 import org.lineageos.settings.pocket.PocketModeEntriesProvider
 import org.lineageos.settings.pocket.PocketModeService
+import org.lineageos.settings.power.PerformanceModeEntriesProvider
+import org.lineageos.settings.power.PerformanceModeTileService
+import org.lineageos.settings.power.PowerModes
 
 /**
  * Hides Settings entries for features the device doesn't have, by disabling their component.
@@ -34,6 +37,9 @@ object SettingsEntries {
             context, PocketModeEntriesProvider::class.java,
             PocketModeService.isSupported(context)
         )
+        val performanceMode = PowerModes.isSupported()
+        setEnabled(context, PerformanceModeEntriesProvider::class.java, performanceMode)
+        setEnabled(context, PerformanceModeTileService::class.java, performanceMode)
     }
 
     private fun setEnabled(context: Context, cls: Class<*>, enabled: Boolean) {

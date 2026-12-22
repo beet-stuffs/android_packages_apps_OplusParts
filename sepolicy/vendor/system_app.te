@@ -1,2 +1,5 @@
 rw_dir_file(system_app, vendor_sysfs_usb_supply)
 rw_dir_file(system_app, vendor_sysfs_graphics)
+
+# Performance mode and Extreme Battery Saver hints
+hal_client_domain(system_app, hal_power)

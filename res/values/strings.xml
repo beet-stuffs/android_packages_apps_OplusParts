@@ -18,6 +18,11 @@
     <string name="ltpo_summary">(Experimental) Allow display to go below the default 60hz</string>
     <string name="ltpo_not_supported">LTPO control is not supported on this device</string>
 
+    <!-- Performance mode -->
+    <string name="performance_mode_title">Performance mode</string>
+    <string name="performance_mode_summary">Keep the processor and graphics running faster. Uses more battery, makes the device warmer and turns off Battery Saver.</string>
+    <string name="performance_mode_error">Couldn\'t change performance mode</string>
+
     <!-- Plus Key -->
     <string name="plus_key_title">Plus Key</string>
     <string name="plus_key_summary">Customize actions for the physical button</string>

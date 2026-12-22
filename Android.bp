@@ -20,6 +20,7 @@ android_app {
     static_libs: [
         "androidx.preference_preference",
         "org.lineageos.settings.resources",
+        "pixel-power-ext-V1-java",
     ],
 
     required: [
